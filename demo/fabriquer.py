@@ -21,8 +21,12 @@ table{border-collapse:collapse;width:100%;margin:4mm 0}td,th{border-bottom:.3mm 
 .tete{display:flex;justify-content:space-between;margin-bottom:12mm;font-size:9.5pt;color:#444}.marque{font-size:15pt;font-weight:700}.petit{font-size:9pt;color:#555}.total td{font-weight:700;border-bottom:0;font-size:12.5pt}"""
 
 def chrome(*args):
-    subprocess.run([CHROME, "--headless=new", f"--user-data-dir={PROFIL}-{threading.get_ident()}", "--no-first-run", "--hide-scrollbars", *args],
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60, check=True)
+    for n in range(3):   # sur un Mac très occupé, Chrome rate parfois son démarrage : on réessaie avec un profil neuf
+        try: return subprocess.run([CHROME, "--headless=new", f"--user-data-dir={PROFIL}-{threading.get_ident()}-{n}", "--no-first-run", "--hide-scrollbars", *args],
+                                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60, check=True)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+            if n == 2: raise
+            time.sleep(2)
 
 def page(corps, css=""):
     f = TMP / f"p{random.randrange(10**9)}.html"

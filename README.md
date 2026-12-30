@@ -1,5 +1,7 @@
 # Éclaireur
 
+**Français** · [English](README.en.md)
+
 **Un explorateur de fichiers pour Mac, fait pour les IA : elles cherchent, il montre. Tu regardes et tu parles.**
 
 [![Voir la vidéo](video/apercu.jpg)](video/eclaireur.mp4)
