@@ -6,9 +6,9 @@
 
 **Il marche d'abord en local : tes papiers personnels restent sur ton Mac.**
 
-[![Voir la vidéo](video/apercu.jpg)](video/eclaireur.mp4)
+[![Voir la vidéo](video/apercu.jpg)](https://github.com/AF2L/eclaireur/raw/main/video/eclaireur.mp4)
 
-*Moins de deux minutes, avec le son. Les papiers, les images et les voix sont fabriqués. Rien n'est accéléré, seules les attentes vides sont coupées. La réponse de l'IA était préparée d'avance.*
+*Un clic sur l'image télécharge la vidéo (6 Mo). Moins de deux minutes, avec le son. Les papiers, les images et les voix sont fabriqués. Rien n'est accéléré, seules les attentes vides sont coupées. La réponse de l'IA était préparée d'avance.*
 
 ## D'abord sur ton Mac
 

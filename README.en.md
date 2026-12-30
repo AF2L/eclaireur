@@ -6,9 +6,9 @@
 
 **Local first: your personal documents stay on your Mac.**
 
-[![Watch the video](video/apercu.jpg)](video/eclaireur.mp4)
+[![Watch the video](video/apercu.jpg)](https://github.com/AF2L/eclaireur/raw/main/video/eclaireur.mp4)
 
-*Under two minutes, in French, with sound. The documents, pictures and voices are all made up. Nothing is sped up, only empty waiting time was cut. The AI's answer was prepared in advance.*
+*Click the picture to download the video (6 MB). Under two minutes, in French, with sound. The documents, pictures and voices are all made up. Nothing is sped up, only empty waiting time was cut. The AI's answer was prepared in advance.*
 
 > **Éclaireur only speaks and understands French for now.** The screens and the guide are in French too.
 
