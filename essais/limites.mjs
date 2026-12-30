@@ -7,7 +7,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { monter, brancher, dodo } from './faux-disque.mjs';
 import { ouvrir } from './pilote.mjs';
-import { jouer, remettre } from './limites-phrases.mjs';
+import { envoye, jouer, remettre } from './limites-phrases.mjs';
 import { pieger, depieger, NOMS } from './pieges.mjs';
 
 const ICI = dirname(fileURLToPath(import.meta.url)), quoi = process.argv.slice(2), lignes = []; let rates = 0;
@@ -15,8 +15,10 @@ const note = (ok, t, d = '') => { lignes.push(1); if (!ok) rates++; console.log(
 /** Une fausse maison et une vraie fenêtre. « dire » passe par le mot d'appel, puis attend que tout soit calme. */
 async function scene(faire, { w = 1200, h = 700 } = {}) {
   const o = await monter(), n = await ouvrir({ w, h }), p = o.p, s = { o, n, p, E: join(o.maison, 'Documents/Essai Éclaireur') };
+  // ECL_LENT=300 : chaque envoi part 0,3 s plus tard, comme sur un Mac très chargé
+  if (process.env.ECL_LENT) await n.avant(`(() => { const f = window.fetch; window.fetch = (u, d) => d?.method === 'POST' ? new Promise(r => setTimeout(r, ${+process.env.ECL_LENT})).then(() => f(u, d)) : f(u, d); })()`);
   p.patience = 20000; // brancher un faux disque retient parfois tout le Mac plus de 2 secondes
-  s.calme = async () => { for (let i = 0; i < 4; i++) { await o.fini(); await dodo(40); } };
+  s.calme = async () => { for (let i = 0; i < 4; i++) { await envoye(n); await o.fini(); await dodo(40); } };
   s.dit = t => n.js(`(() => { const a = eclaireur.appel.lire(${JSON.stringify('Ana, ' + t)}, true); if (a.phrase) eclaireur.entendre(a.phrase); return a.phrase ?? null; })()`);
   s.dire = async (t, ms = 60) => { await s.dit(t); await dodo(ms); await s.calme(); return p.question?.texte ?? p.dit; };
   s.oui = async () => { await o.oui(); await s.calme(); return p.dit; };
@@ -31,7 +33,7 @@ async function scene(faire, { w = 1200, h = 700 } = {}) {
 /** Des phrases écrites par quelqu'un qui n'a pas vu le programme : chacune est dite, puis « oui », et les fichiers sont comparés. */
 const phrases = (fichier, titre, garder) => () => scene(async s => {
   s.nom = titre; const l = JSON.parse(readFileSync(join(ICI, fichier), 'utf8')).filter(x => !x.attend.some(g => ['zoomer', 'dezoomer', 'bouger'].includes(g.geste))).filter(garder ?? (() => true)), G = [['ne rien toucher quand rien n’est demandé', x => !x.attend.length], ['plusieurs gestes dans une phrase', x => x.attend.length > 1], ['plusieurs fichiers d’un coup', x => x.attend[0]?.quoi?.length > 1], ['un seul geste', () => true]], r = G.map(([t]) => ({ t, n: 0, mal: [] })); mkdirSync(s.E, { recursive: true });
-  for (const x of l) { let d; try { d = await Promise.race([jouer(s.o, s.n, s.E, x), new Promise(ok => setTimeout(ok, 8000, 'bloqué'))]); } catch (e) { d = e.message; } const g = r[G.findIndex(([, f]) => f(x))]; g.n++; if (d) g.mal.push(`« ${x.dit} » : ${d}`); }
+  for (const x of l) { let d; try { d = await Promise.race([jouer(s.o, s.n, s.E, x), new Promise(ok => setTimeout(ok, 20000, 'bloqué'))]); } catch (e) { d = e.message; } const g = r[G.findIndex(([, f]) => f(x))]; g.n++; if (d) g.mal.push(`« ${x.dit} » : ${d}`); }
   for (const g of r) if (g.n) note(!g.mal.length, `${titre}, ${g.t} : ${g.n - g.mal.length} sur ${g.n}`, g.mal.join('\n     '));
 });
 

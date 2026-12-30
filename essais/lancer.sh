@@ -9,7 +9,9 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."
 export PATH="$PATH:/opt/homebrew/bin:$(ls -d "$HOME"/.nvm/versions/node/*/bin 2>/dev/null | tail -1)"
-mkdir -p donnees
+mkdir -p donnees/essais
+# Un essai interrompu laisse son faux disque branché, et le suivant en compte un de trop.
+if [ "${1:-tout}" = tout ]; then for d in "/Volumes/ESSAI SSD"*; do [ -d "$d" ] && hdiutil info | grep -q "/ecl-dmg-" && hdiutil detach "$d" > /dev/null; done; fi
 if [ ! -x donnees/lecteur ] || [ -n "$(find moteur/lecteur -name '*.swift' -newer donnees/lecteur)" ]; then swiftc -O -swift-version 5 moteur/lecteur/*.swift -o donnees/lecteur || exit 1; fi
 [ -d demo/Maison ] || python3 demo/fabriquer.py || exit 1
 [ -d demo/Bazar ] || python3 demo/bazar.py || exit 1
@@ -21,7 +23,7 @@ if [ ! -x donnees/lecteur ] || [ -n "$(find moteur/lecteur -name '*.swift' -newe
 case "${1:-tout}" in moteur|tri-moteur|ia|parcours|gestes|mots-surs|porte) ;; *) if [ -z "${ECLAIREUR_ESSAI:-}" ]; then
   ATELIER=$(mktemp -d) && ATELIER=$(cd "$ATELIER" && pwd -P); A="$ATELIER/Éclaireur essai.app"
   trap '/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -u "$A" 2>/dev/null; rm -rf "$ATELIER"' EXIT
-  ./app/construire.sh essai "$ATELIER" > /dev/null || exit 1; export ECLAIREUR_ESSAI="$A"; fi ;; esac
+  ./app/construire.sh essai "$ATELIER" > "$ATELIER/dit.txt" || { echo "La version d'essai n'a pas pu être fabriquée."; cat "$ATELIER/dit.txt"; exit 1; }; export ECLAIREUR_ESSAI="$A"; fi ;; esac
 un() { case "$1" in
   moteur) node --test --test-reporter=spec essais/moteur.test.mjs ;;
   parcours|gestes) node --test --test-reporter=spec "essais/$1.test.mjs" ;;

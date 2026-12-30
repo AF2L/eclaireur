@@ -79,11 +79,11 @@ export class Parcours {
   agir(d) { if (d.accueil) this.accueil = true; if (d.faire === 'stop') return Promise.resolve(this.stop()); const r = this.tour.then(() => this.faire(d)).catch(e => { this.dire(this.excuse(e)); return {}; }); this.tour = r; return r; }
   /** Une fenêtre d'autorisation du Mac retient la lecture tant que l'humain n'y a pas répondu. On n'attend pas avec elle : l'écran le dit,
    *  les demandes suivantes passent, et « suite » reprend toute seule dès que le Mac laisse lire, sauf si l'humain a demandé autre chose. */
-  async patienter(cle, lire, nom, suite = null) {
+  async patienter(cle, lire, nom, suite = null, { delai = this.patience, dit = `« ${nom} » ne s’ouvre pas encore. Si le Mac te demande ton accord, réponds dans sa fenêtre` } = {}) {
     let p = this.retenus.get(cle), m; if (!p) { p = lire(); this.retenus.set(cle, p); const fin = () => this.retenus.delete(cle); p.then(fin, fin); }
-    const r = await Promise.race([p, new Promise(ok => { m = setTimeout(ok, this.patience, LONG); })]); clearTimeout(m); if (r !== LONG) return r;
+    const r = await Promise.race([p, new Promise(ok => { m = setTimeout(ok, delai, LONG); })]); clearTimeout(m); if (r !== LONG) return r;
     if (suite) { const j = this.aReprendre = {}, reprendre = () => { if (this.aReprendre === j && this.place) this.agir(suite); }; p.then(reprendre, reprendre); }
-    throw Object.assign(new Error(`« ${nom} » ne s’ouvre pas encore. Si le Mac te demande ton accord, réponds dans sa fenêtre`), { code: 'attente' });
+    throw Object.assign(new Error(dit), { code: 'attente' });
   }
   excuse(e) { return e.code === 'acces' ? `${maj(e.message)}. Dis « donne tous les accès » pour voir comment faire.` : `${maj(e.message)}.`; }
   /** Les éléments désignés par l'écran, tels qu'ils étaient quand l'humain les a vus. */
@@ -205,7 +205,8 @@ export class Parcours {
   }
   async entrer(x, par) {
     if (x.genre === 'corbeille') return this.aller({ genre: 'corbeille' }); if (x.a) { const r = await this.patienter(`suivre ${x.c}`, () => this.l.demander('suivre', { c: x.c }), x.nom, { faire: 'entrer', ns: [x.i] }); if (r.d) return this.aller({ genre: 'dossier', c: r.c, par }); const s = await stat(r.c); x = { ...x, c: r.c, n: basename(r.c), t: s.size, m: Math.floor(s.mtimeMs / 1000) }; }
-    else if (x.d || x.disque || x.lieu) return this.aller({ genre: 'dossier', c: x.c, par }); this.fermerFichier(); this.fiche = null; this.ouvertI = x.i; const f = await this.t.regarderHors({ ...x, ou: x.c }); if (!this.place) { this.t.oublierHors(); return {}; } this.f = f; return this.dire('');
+    else if (x.d || x.disque || x.lieu) return this.aller({ genre: 'dossier', c: x.c, par }); this.fermerFichier(); this.fiche = null; this.ouvertI = x.i; // Lire un scan ou une photo dépend de Vision, d'Apple : la première fois, ou quand une autre application occupe la puce d'IA, cela peut durer. On le dit, les autres demandes passent, et le fichier s'ouvre tout seul une fois lu.
+    const f = await this.patienter(`regarder ${this.t.ecartes ?? 0} ${x.c} ${x.t} ${x.m}`, () => this.t.regarderHors({ ...x, ou: x.c }), x.nom, { faire: 'entrer', ns: [x.i] }, { delai: 2 * this.patience, dit: `« ${x.nom} » est long à lire. Il s’ouvrira tout seul` }); if (!this.place) { this.t.oublierHors(); return {}; } this.f = f; return this.dire('');
   }
   fermerFichier() { if (this.f) { this.t.oublierHors(); this.f = null; } }
   async reviens() {

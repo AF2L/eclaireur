@@ -1,14 +1,14 @@
 // Les ordres qu'on dit rarement (ZIP, étiquette, coller, éjecter, corbeille, vidéo…), dits par six voix à la vraie dictée d'Apple, puis rejoués dans la vraie fenêtre, par le chemin du micro, sur une fausse maison et un faux SSD.
 // Un ordre passe si au moins cinq voix sur six font ce qu'il faut. Sans micro ni haut-parleurs. Aucun vrai dossier, disque ni corbeille.
 //   node essais/ordres-rares.mjs ecouter   refaire écouter les phrases (environ six minutes)
-//   node essais/ordres-rares.mjs           rejouer ce qui a été écrit (donnees/essais/dictees-rares.json)
+//   node essais/ordres-rares.mjs           rejouer ce qui a été écrit (essais/dictees-rares.json)
 import { execFileSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { BASE, brancher, dodo, monter } from './faux-disque.mjs';
 import { MICRO, ouvrir } from './pilote.mjs';
-const GARDE = join(BASE, 'donnees/essais/dictees-rares.json'), VOIX = ['michael', 'charles', 'rafael', 'mary', 'lola', 'giovanni'], sortie = []; let rates = 0; const dire = t => { sortie.push(t); console.log(t); };
+const GARDE = join(BASE, 'essais/dictees-rares.json'), VOIX = ['michael', 'charles', 'rafael', 'mary', 'lola', 'giovanni'], sortie = []; let rates = 0; const dire = t => { sortie.push(t); console.log(t); };
 const VIDEO = 'demo/Maison/Vidéos/Anniversaire.mp4', t = (a, b) => m => m.t >= a && m.t <= b;
 /** L'endroit, ce que la dictée y attend, la phrase, et ce qui doit se voir : un texte à l'écran, ou l'état de la vidéo (partie de la 12e seconde sur 40). */
 export const ORDRES = [

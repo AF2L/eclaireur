@@ -148,6 +148,18 @@ test('une fenêtre d’autorisation acceptée : le dossier demandé s’ouvre to
   r.rendre(); assert.ok(await attendre(() => o.p.titre() === 'Bureau'), o.p.titre()); await o.p.tour; assert.deepEqual(o.noms(), ['photo.txt']); assert.equal(o.p.retenus.size, 0); await o.faire('reviens'); assert.equal(o.p.titre(), 'Documents');
 }));
 
+// Le 31 décembre 2026, une autre application occupait la puce d'IA du Mac : Vision n'a pas rendu une photo pendant 8 minutes, et Éclaireur n'a rien dit.
+test('une photo très longue à lire : l’écran le dit, les demandes suivantes passent, et elle ne s’impose pas après', () => avecRetenu(async (o, r) => {
+  const c = join(o.D, 'lente.txt'); writeFileSync(c, 'lente\n'); await o.aller(o.D); r.poser({ chemin: c }); const t = Date.now(); await o.sur('entrer', 'lente.txt'); assert.ok(Date.now() - t < 2000, `${Date.now() - t} ms`); assert.equal(o.dit(), '« lente.txt » est long à lire. Il s’ouvrira tout seul.'); assert.equal(o.p.f, null); assert.equal(o.etape(), 'dossier');
+  o.p.patience = 20000; await o.sur('entrer', 'note.txt'); assert.equal(o.p.f?.nom, 'note.txt', 'un autre fichier s’ouvre pendant ce temps'); r.rendre(); await dodo(500); await o.p.tour; assert.equal(o.p.f?.nom, 'note.txt', 'le premier ne s’impose pas');
+  await o.sur('entrer', 'lente.txt'); assert.equal(o.p.f?.nom, 'lente.txt', o.dit()); assert.equal(o.p.f.etat, 'pret'); assert.ok(o.s.terrain.fichiers.has(o.p.f.id), 'son image reste servie');
+}));
+
+test('une photo très longue à lire s’ouvre toute seule dès qu’elle est lue', () => avecRetenu(async (o, r) => {
+  const c = join(o.D, 'lente.txt'); writeFileSync(c, 'lente\n'); await o.aller(o.D); r.poser({ chemin: c }); await o.sur('entrer', 'lente.txt'); await o.sur('entrer', 'lente.txt'); assert.match(o.dit(), /est long à lire/); assert.equal(o.p.retenus.size, 1, 'une seule lecture attend, même redemandée');
+  r.rendre(); assert.ok(await attendre(() => o.p.f?.nom === 'lente.txt'), o.dit()); await o.p.tour; assert.equal(o.p.f.etat, 'pret'); assert.ok(o.p.f.lignes.length, 'son texte est lu'); assert.equal(o.p.retenus.size, 0);
+}));
+
 test('une fenêtre d’autorisation refusée : l’écran « endroit fermé » dit comment faire', () => avecRetenu(async (o, r) => {
   const B = join(o.maison, 'Desktop'); await o.faire('commencer'); r.poser({ chemin: B, refus: true }); await o.faire('aller', { vers: 'le bureau' }); assert.match(o.dit(), /ne s’ouvre pas encore/); chmodSync(B, 0o000);
   try { r.rendre(); assert.ok(await attendre(() => /réservé|ne me laisse pas entrer/.test(o.dit() ?? '')), o.dit()); await o.p.tour; await o.faire('aller', { vers: 'mes documents' }); assert.equal(o.p.titre(), 'Documents'); assert.equal(o.p.vue().refus, null); } finally { chmodSync(B, 0o755); }
