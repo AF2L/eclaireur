@@ -1,0 +1,7 @@
+Police : Schibsted Grotesk
+Source : fontsource:schibsted-grotesk
+Page officielle : https://fontsource.org/fonts/schibsted-grotesk
+Licence : OFL-1.1
+Téléchargée le : 26/12/2026
+Précautions : Jeu latin découpé par Google (sans nom réservé) : utilisable tel quel.
+Fichiers : schibsted-grotesk-latin-wght-italic.woff2, schibsted-grotesk-latin-wght-normal.woff2

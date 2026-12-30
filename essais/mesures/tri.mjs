@@ -1,0 +1,25 @@
+// Le tri se trompe-t-il ? Quatre jeux de papiers inventés : trois ont servi à le régler (bazar, rangement, famille), le dernier jamais (témoin).
+// « node essais/mesures/tri.mjs [--detail] [--grille] ». Le témoin ne doit rien ranger à tort. S'il sert un jour à régler, en écrire un autre.
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, realpathSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { basename, dirname, join } from 'node:path'; import { fileURLToPath } from 'node:url';
+import { demarrer } from '../../moteur/serveur.mjs'; import { classer } from '../../moteur/tri.mjs';
+const ICI = dirname(fileURLToPath(import.meta.url)), DEMO = join(ICI, '../../demo'), n = x => x.normalize('NFC'), detail = process.argv.includes('--detail');
+const enTexte = nom => T => { const j = JSON.parse(readFileSync(join(ICI, nom), 'utf8')); for (const [r, t] of Object.entries(j.ranges)) { mkdirSync(join(T, 'Documents', dirname(r)), { recursive: true }); writeFileSync(join(T, 'Documents', r), t); } for (const x of ['Téléchargements', 'Bureau']) mkdirSync(join(T, x)); j.vrac.forEach(([, nom, t], i) => writeFileSync(join(T, ['Téléchargements', 'Bureau'][i % 2], nom), t)); const v = new Map(j.vrac.map(([d, nom]) => [nom, d || null])); return r => v.get(basename(r)); };
+const JEUX = {
+  bazar: T => {
+    const vrai = { '8841207.pdf': 'Voiture', 'contrôle technique.pdf': 'Voiture', 'unnamed.pdf': 'Voiture', 'facture (2).pdf': 'Voiture', 'F-2207.pdf': 'Voiture', 'scan0012.pdf': 'Voiture|Assurance', 'IMG_2231.jpg': 'Voiture', 'truc à faire.txt': 'Voiture', 'scan0007.pdf': 'Assurance', 'document (3).pdf': 'École', 'FA-99120.pdf': 'Dépenses' };
+    for (const x of readdirSync(join(DEMO, 'Maison'))) if (n(x) !== 'À trier') cpSync(join(DEMO, 'Maison', x), join(T, 'Documents', x), { recursive: true }); cpSync(join(DEMO, 'Bazar/Téléchargements'), join(T, 'Téléchargements'), { recursive: true }); cpSync(join(DEMO, 'Bazar/Bureau'), join(T, 'Bureau'), { recursive: true }); cpSync(join(DEMO, 'Bazar/Documents/vieux bureau'), join(T, 'Bureau/divers'), { recursive: true }); cpSync(join(DEMO, 'Bazar/Documents/scan0007.pdf'), join(T, 'Bureau/scan0007.pdf'));
+    return r => /^IMG_3\d+\.jpg$/.test(basename(r)) ? 'Photos' : vrai[n(basename(r))] ?? null;
+  },
+  rangement: T => { for (const x of ['Téléchargements', 'Bureau', 'Documents']) cpSync(join(DEMO, 'Rangement', x), join(T, x), { recursive: true }); const v = JSON.parse(readFileSync(join(ICI, 'tri-verite.json'), 'utf8').normalize('NFC')); return r => v[n(r)]; },
+  famille: enTexte('tri-famille.json'), 'témoin': enTexte('tri-temoin.json'),
+};
+const grille = {}, sorties = await Promise.all(Object.entries(JEUX).map(async ([nom, faire]) => {
+  const tmp = realpathSync(mkdtempSync(join(tmpdir(), 'ecl-mes-'))), T = join(tmp, 'T'); mkdirSync(T); const vrai = faire(T), s = await demarrer({ port: 0, dossier: ['Téléchargements', 'Bureau', 'Documents'].map(x => join(T, x)), donnees: join(tmp, 'd'), corbeille: tmp }); await s.terrain.pret(); if (process.argv.includes('--grille')) { grille[nom] = r => { const c = classer(s.terrain, r); let j = 0, f = 0; for (const p of c.paquets) for (const x of p.fichiers) if (!p.photos) (vrai(x.r) ?? '').split('|').includes(n(basename(p.vers))) ? j++ : f++; return [j, f]; }; }
+  const c = classer(s.terrain), l = [];
+  let juste = 0, faux = 0, avec = 0, un = 0, trois = 0;
+  for (const p of c.paquets) for (const f of p.fichiers) { const v = vrai(f.r), ok = (v ?? '').split('|').includes(n(basename(p.vers))); ok ? juste++ : faux++; if (!ok || detail) l.push(`  ${ok ? 'juste' : 'FAUX '} ${f.nom} → ${basename(p.vers)}${ok ? '' : ` | vrai : ${v ?? 'nulle part'} | ${[...p.mots].slice(0, 6).map(x => x[0])}`}`); }
+  for (const x of c.doute) { if (x.copie) continue; const v = vrai(x.f.r), i = x.notes.slice(0, 3).map(y => n(basename(y.d))); if (v) { avec++; un += v.split('|').includes(i[0]); trois += i.some(y => v.split('|').includes(y)); } if (detail) l.push(`  demande ${x.f.nom} | vrai : ${v ?? 'nulle part'} | ${x.notes.slice(0, 3).map(y => `${basename(y.d)} ${y.s.toFixed(2)}`).join(', ')}`); }
+  await s.arreter(); rmSync(tmp, { recursive: true, force: true }); return { faux, nom, texte: `${nom} : ${c.vrac} en vrac, ${juste} rangés juste, ${faux} à tort, ${c.doute.length} à demander (${c.doute.filter(x => x.copie).length} copies ; ${avec} avaient une place : 1re idée juste ${un}, dans les trois ${trois})${l.length ? '\n' + l.join('\n') : ''}` };
+}));
+for (const x of sorties) console.log(x.texte);
+for (const inconnu of Object.keys(grille).length ? [0, .3, .5, .7, 1] : []) for (const seuil of [.15, .2, .25, .3, .35]) for (const ecart of [.08, .12, .16]) { const r = Object.entries(grille).map(([k, g]) => [k, ...g({ seuil, ecart, inconnu, numero: .12 })]); if (r.reduce((a, x) => a + x[2], 0) <= 2) console.log(inconnu, seuil, ecart, '|', r.map(([k, j, f]) => `${k} ${j} justes ${f} à tort`).join(' | ')); } process.exit(sorties.find(x => x.nom === 'témoin').faux ? 1 : 0);

@@ -1,0 +1,119 @@
+[
+ {
+  "famille": "Ce que la dictée a vraiment écrit (ordres rares)",
+  "pourquoi": "Relevé le 30 décembre 2026 en faisant écouter chaque ordre par la dictée d’Apple, avec six voix fabriquées.",
+  "phrases": [
+   {
+    "lieu": "Photos",
+    "dit": "Anna est plus récents",
+    "attend": [
+     {
+      "geste": "trier",
+      "par": "date"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Anna n'est plus récent d'abord",
+    "attend": [
+     {
+      "geste": "trier",
+      "par": "date"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Anna les plus récentes d'abord",
+    "attend": [
+     {
+      "geste": "trier",
+      "par": "date"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Anna est plus gros",
+    "attend": [
+     {
+      "geste": "trier",
+      "par": "taille"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Anna paroles alphabétique",
+    "attend": [
+     {
+      "geste": "trier",
+      "par": "nom"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Anna par ordre alphabétique",
+    "attend": [
+     {
+      "geste": "trier",
+      "par": "nom"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Anna renomme le numéro deux plage",
+    "attend": [
+     {
+      "geste": "renommer",
+      "quoi": [
+       "La prairie.jpg"
+      ],
+      "vers": "Plage"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Anna fait un double du numéro deux",
+    "attend": [
+     {
+      "geste": "dupliquer",
+      "quoi": [
+       "La prairie.jpg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "famille": "Presque ces ordres, et pourtant non",
+  "pourquoi": "Les corrections ne doivent rien inventer : quelqu’un raconte.",
+  "phrases": [
+   {
+    "lieu": "Essai",
+    "dit": "Anna est plus grosse que lui",
+    "attend": []
+   },
+   {
+    "lieu": "Essai",
+    "dit": "Anna est plus vieille",
+    "attend": []
+   },
+   {
+    "lieu": "Essai",
+    "dit": "Anna a fait un dossier sur ses vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Essai",
+    "dit": "Anna a monté les marches",
+    "attend": []
+   }
+  ]
+ }
+]

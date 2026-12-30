@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Éclaireur</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="polices/schibsted/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="toile" aria-hidden="true"></canvas>
+<main id="scene">
+  <div id="legendes"></div>
+  <section id="reponse" aria-label="La réponse" hidden></section>
+  <section id="proposition" aria-label="Proposition" hidden></section>
+  <section id="contenu" aria-label="Ce qu’il y a dans le ZIP" hidden></section>
+  <section id="tri" aria-label="Le rangement" hidden></section>
+  <section id="parcours" aria-label="Ton Mac" hidden></section>
+  <section id="surs" aria-label="Les phrases sûres" hidden></section>
+  <video id="media" playsinline hidden></video>
+  <div id="onde" aria-hidden="true" hidden></div>
+  <div id="temps" aria-label="Le temps qui passe" hidden><span></span><i><b></b></i><span></span></div>
+</main>
+<footer id="bande">
+  <p id="lieu"><span id="couleur"></span><span id="nom"></span></p>
+  <p id="dit" role="status" aria-live="polite"></p>
+  <nav id="chapitres" aria-label="Le film"></nav>
+  <div id="idees" aria-label="Ce que tu peux dire" hidden></div>
+  <div id="cote"><div><button id="voix" type="button"></button></div><p id="etat"></p></div>
+</footer>
+<div id="commandes" aria-label="Commandes à la main">
+  <button type="button" data-ordre="maison">Tout voir</button>
+  <button type="button" data-ordre="precedent">Précédent</button>
+  <button type="button" data-ordre="bascule" id="bascule">Pause</button>
+  <button type="button" data-ordre="suivant">Suivant</button>
+  <button type="button" data-ordre="app" class="doc">Ouvrir dans son app</button>
+  <button type="button" data-ordre="finder" class="doc">Voir dans le Finder</button>
+  <button type="button" data-ordre="cadenas" id="cadenas">Fermer à l’IA</button>
+  <button type="button" data-ordre="disques" id="disques">Mes disques</button>
+  <button type="button" data-ordre="choisir">Changer de dossier</button>
+</div>
+<section id="accords" aria-label="Les autorisations" hidden></section>
+<div id="liste" class="invisible" aria-label="Fichiers du dossier"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

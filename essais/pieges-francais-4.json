@@ -1,0 +1,132 @@
+[
+  {
+    "famille": "Philippe, patron pressé",
+    "pourquoi": "Dicte dans sa voiture entre deux rendez-vous : phrases courtes, mots avalés, il se corrige en route",
+    "phrases": [
+      {"dit": "Ana ouvre-moi l'assurance auto vite fait", "lieu": "Voiture", "attend": [{"geste": "ouvrir", "quoi": ["assurance auto.pdf"]}]},
+      {"dit": "Ana la facture du garage tu me la copies dans vacances non pas vacances dans papiers", "lieu": "Voiture", "attend": [{"geste": "copier", "quoi": ["facture garage juillet.pdf"], "vers": "Papiers"}]},
+      {"dit": "Ana le contrôle technique poubelle il est plus bon", "lieu": "Voiture", "attend": [{"geste": "supprimer", "quoi": ["contrôle technique.pdf"]}]},
+      {"dit": "Ana renomme la facture", "lieu": "Voiture", "attend": [{"geste": "demander"}]},
+      {"dit": "Ana attends 2 secondes j'ai un appel", "lieu": "Essai", "attend": []},
+      {"dit": "Ana crée-moi un dossier Clients et mets badges dedans", "lieu": "Essai", "attend": [{"geste": "creer", "vers": "Clients"}, {"geste": "deplacer", "quoi": ["Badges"], "vers": "Clients"}]},
+      {"dit": "Ana ouvre papiers", "lieu": "Essai", "attend": [{"geste": "ouvrir", "quoi": ["Papiers"]}]}
+    ]
+  },
+  {
+    "famille": "Nathalie, infirmière fatiguée",
+    "pourquoi": "Sort de garde : hésite, dit euh, se trompe de nom et se reprend, oublie des morceaux",
+    "phrases": [
+      {"dit": "Ana euh tu peux me supprimer la photo de la prairie s'il te plaît", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La prairie.jpg"]}]},
+      {"dit": "Ana mets le viaduc et euh le pont du train dans vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le viaduc.jpg", "Le pont du train.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana j'ai fait 12 heures de garde je vois plus clair", "lieu": "Photos", "attend": []},
+      {"dit": "Ana faut que tu me déplaces le belvédère", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+      {"dit": "Ana supprime les chênes ah non pardon pas les chênes le blason", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le blason.png"]}]},
+      {"dit": "Ana il fait quelle taille le fichier de l'assurance", "lieu": "Voiture", "attend": [{"geste": "infos", "quoi": ["assurance auto.pdf"]}]},
+      {"dit": "Ana tu peux mettre le dossier photos dans vacances", "lieu": "Essai", "attend": [{"geste": "deplacer", "quoi": ["Photos"], "vers": "Vacances"}]}
+    ]
+  },
+  {
+    "famille": "Titou, Marseillais",
+    "pourquoi": "Parle imagé et familier, met le nom au début de la phrase et le reprend ensuite",
+    "phrases": [
+      {"dit": "Ana vas-y fais péter la croix du bois que je la voie en grand", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["La croix du Bois.jpg"]}]},
+      {"dit": "Ana la prairie là tu me la dégages elle est toute floue", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La prairie.jpg"]}]},
+      {"dit": "Ana le belvédère il est magnifique fais-m'en un double", "lieu": "Photos", "attend": [{"geste": "dupliquer", "quoi": ["Le belvédère.jpg"]}]},
+      {"dit": "Ana oh fan j'ai mis 3 heures pour monter au belvédère l'autre jour", "lieu": "Photos", "attend": []},
+      {"dit": "Ana tu me prends le viaduc et le pont et zou dans vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le viaduc.jpg", "Le pont du train.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana oh j'ai fait une couillonnade annule", "lieu": "Essai", "attend": [{"geste": "annuler"}]},
+      {"dit": "Ana badges tu me le changes de nom tu l'appelles écussons", "lieu": "Essai", "attend": [{"geste": "renommer", "quoi": ["Badges"], "vers": "écussons"}]}
+    ]
+  },
+  {
+    "famille": "Corinne, Suissesse",
+    "pourquoi": "Tournures de Suisse romande : volontiers, voir après le verbe, ça joue, pis",
+    "phrases": [
+      {"dit": "Ana tu peux volontiers me mettre la huitième dans vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Les chênes.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana copie la prairie et les chênes dans vacances pis après ça joue", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg", "Les chênes.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana efface voir le blason c'est même pas une photo", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le blason.png"]}]},
+      {"dit": "Ana fais-moi un dossier Garage et mets la facture dedans", "lieu": "Voiture", "attend": [{"geste": "creer", "vers": "Garage"}, {"geste": "deplacer", "quoi": ["facture garage juillet.pdf"], "vers": "Garage"}]},
+      {"dit": "Ana montre-moi voir les informations du contrôle technique", "lieu": "Voiture", "attend": [{"geste": "infos", "quoi": ["contrôle technique.pdf"]}]},
+      {"dit": "Ana c'est combien déjà l'amende quand on oublie le contrôle technique", "lieu": "Voiture", "attend": []},
+      {"dit": "Ana tu me montres ce qu'il y a dans photos", "lieu": "Essai", "attend": [{"geste": "ouvrir", "quoi": ["Photos"]}]}
+    ]
+  },
+  {
+    "famille": "Minh, étudiant étranger",
+    "pourquoi": "Apprend le français : verbes mal conjugués, le et la mélangés, petits mots oubliés",
+    "phrases": [
+      {"dit": "Ana s'il te plaît je veux que tu supprimer la photo de le viaduc", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le viaduc.jpg"]}]},
+      {"dit": "Ana tu peux déplace le vieux maison dans dossier vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La vieille maison.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana ouvrir la photo numéro 5", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le blason.png"]}]},
+      {"dit": "Ana s'il te plaît mettre la photo dans dossier vacances", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+      {"dit": "Ana comment on dit en français le papier pour la voiture", "lieu": "Voiture", "attend": []},
+      {"dit": "Ana le facture de garage il faut changer le nom pour réparation juillet", "lieu": "Voiture", "attend": [{"geste": "renommer", "quoi": ["facture garage juillet.pdf"], "vers": "réparation juillet"}]},
+      {"dit": "Ana créer une nouveau dossier il s'appelle université", "lieu": "Essai", "attend": [{"geste": "creer", "vers": "université"}]}
+    ]
+  },
+  {
+    "famille": "Monsieur Delmas, professeur de lettres",
+    "pourquoi": "Fait de belles phrases, conditionnel et formules de politesse, mots recherchés",
+    "phrases": [
+      {"dit": "Ana aurais-tu l'amabilité de placer la croix du Bois dans le dossier vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La croix du Bois.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana je souhaiterais que les photographies soient classées par ordre alphabétique", "lieu": "Photos", "attend": [{"geste": "trier", "par": "nom"}]},
+      {"dit": "Ana veuillez supprimer toutes les images à l'exception du belvédère et du viaduc", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La croix du Bois.jpg", "La prairie.jpg", "La vieille maison.jpg", "Le blason.png", "Le pont du train.jpg", "Les chênes.jpg"]}]},
+      {"dit": "Ana si j'avais le temps je rebaptiserais tous ces dossiers mais ce sera pour une autre fois", "lieu": "Essai", "attend": []},
+      {"dit": "Ana pourrais-tu donner à la photographie de la prairie le titre de pâturage d'été", "lieu": "Photos", "attend": [{"geste": "renommer", "quoi": ["La prairie.jpg"], "vers": "pâturage d'été"}]},
+      {"dit": "Ana il conviendrait de dupliquer le document d'assurance par précaution", "lieu": "Voiture", "attend": [{"geste": "dupliquer", "quoi": ["assurance auto.pdf"]}]},
+      {"dit": "Ana auriez-vous la gentillesse d'ouvrir le dossier des badges", "lieu": "Essai", "attend": [{"geste": "ouvrir", "quoi": ["Badges"]}]}
+    ]
+  },
+  {
+    "famille": "Inès, ado",
+    "pourquoi": "Parle vite, dit les numéros plutôt que les noms, mots de son âge",
+    "phrases": [
+      {"dit": "Ana vire la 3 et la 5", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg", "Le blason.png"]}]},
+      {"dit": "Ana genre mets toutes les photos dans vacances sauf le blason", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La croix du Bois.jpg", "La prairie.jpg", "La vieille maison.jpg", "Le belvédère.jpg", "Le pont du train.jpg", "Le viaduc.jpg", "Les chênes.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana vas-y trie par date", "lieu": "Essai", "attend": [{"geste": "trier", "par": "date"}]},
+      {"dit": "Ana mdr ma mère elle a cru que le viaduc c'était un pont romain", "lieu": "Photos", "attend": []},
+      {"dit": "Ana balance la 2 la 4 et la 7 dans à trier", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La prairie.jpg", "Le belvédère.jpg", "Le viaduc.jpg"], "vers": "À trier"}]},
+      {"dit": "Ana ouvre la dernière", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Les chênes.jpg"]}]},
+      {"dit": "Ana fais un dossier Insta et copie photos dedans", "lieu": "Essai", "attend": [{"geste": "creer", "vers": "Insta"}, {"geste": "copier", "quoi": ["Photos"], "vers": "Insta"}]}
+    ]
+  },
+  {
+    "famille": "Raymond, retraité",
+    "pourquoi": "Explique toujours pourquoi il demande quelque chose, avant ou après la demande",
+    "phrases": [
+      {"dit": "Ana comme ma fille veut voir la vieille maison où j'ai grandi copie-la dans vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La vieille maison.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana tu peux effacer le pont du train parce que je l'ai déjà en double sur l'autre ordinateur", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le pont du train.jpg"]}]},
+      {"dit": "Ana les chênes c'est mon père qui les a plantés en 52", "lieu": "Photos", "attend": []},
+      {"dit": "Ana l'assurance auto mets-la dans à trier parce que je dois appeler mon assureur lundi", "lieu": "Voiture", "attend": [{"geste": "deplacer", "quoi": ["assurance auto.pdf"], "vers": "À trier"}]},
+      {"dit": "Ana supprime la facture de juillet je l'ai payée et je l'ai déjà imprimée", "lieu": "Voiture", "attend": [{"geste": "supprimer", "quoi": ["facture garage juillet.pdf"]}]},
+      {"dit": "Ana le dossier badges tu peux le mettre à la corbeille vu que le club a fermé", "lieu": "Essai", "attend": [{"geste": "supprimer", "quoi": ["Badges"]}]},
+      {"dit": "Ana j'aimerais ranger le dossier papiers dans à trier parce qu'il y a du ménage à faire dedans", "lieu": "Essai", "attend": [{"geste": "deplacer", "quoi": ["Papiers"], "vers": "À trier"}]}
+    ]
+  },
+  {
+    "famille": "Bastien, photographe",
+    "pourquoi": "Trie ses images par lots, donne des plages de numéros et plusieurs noms à la suite",
+    "phrases": [
+      {"dit": "Ana les 3 premières tu les mets dans vacances et le reste tu le mets dans à trier", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La croix du Bois.jpg", "La prairie.jpg", "La vieille maison.jpg"], "vers": "Vacances"}, {"geste": "deplacer", "quoi": ["Le belvédère.jpg", "Le blason.png", "Le pont du train.jpg", "Le viaduc.jpg", "Les chênes.jpg"], "vers": "À trier"}]},
+      {"dit": "Ana crée un dossier Sélection et copie dedans la croix du bois le belvédère et le viaduc", "lieu": "Photos", "attend": [{"geste": "creer", "vers": "Sélection"}, {"geste": "copier", "quoi": ["La croix du Bois.jpg", "Le belvédère.jpg", "Le viaduc.jpg"], "vers": "Sélection"}]},
+      {"dit": "Ana trie par taille que je voie les plus lourdes", "lieu": "Photos", "attend": [{"geste": "trier", "par": "taille"}]},
+      {"dit": "Ana renomme le pont du train en pont ferroviaire", "lieu": "Photos", "attend": [{"geste": "renommer", "quoi": ["Le pont du train.jpg"], "vers": "pont ferroviaire"}]},
+      {"dit": "Ana passe la bonne dans vacances", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+      {"dit": "Ana de la 4 à la 6 tu les copies dans à trier", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le belvédère.jpg", "Le blason.png", "Le pont du train.jpg"], "vers": "À trier"}]},
+      {"dit": "Ana la lumière est vraiment dure sur celle de la prairie j'aurais dû y aller le matin", "lieu": "Photos", "attend": []}
+    ]
+  },
+  {
+    "famille": "Sandrine, jamais seule dans la pièce",
+    "pourquoi": "Parle à l'application et à sa famille en même temps, les deux se mélangent dans la même phrase",
+    "phrases": [
+      {"dit": "Ana ouvre le belvédère tiens regarde chéri c'est là qu'on a pique-niqué", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le belvédère.jpg"]}]},
+      {"dit": "Ana supprime la Paul arrête 2 secondes supprime la prairie", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La prairie.jpg"]}]},
+      {"dit": "Ana attends Martine tu veux laquelle la facture d'accord copie la facture dans à trier", "lieu": "Voiture", "attend": [{"geste": "copier", "quoi": ["facture garage juillet.pdf"], "vers": "À trier"}]},
+      {"dit": "Ana dis Sophie tu peux mettre la table j'arrive", "lieu": "Photos", "attend": []},
+      {"dit": "Ana ouvre vacances non mais maman je t'ai dit qu'on partait le 12", "lieu": "Essai", "attend": [{"geste": "ouvrir", "quoi": ["Vacances"]}]},
+      {"dit": "Ana mets les chênes oui oui j'arrive et la croix dans vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Les chênes.jpg", "La croix du Bois.jpg"], "vers": "Vacances"}]},
+      {"dit": "Ana reviens au dossier d'avant oui Julien 2 minutes et je te rends l'ordi", "lieu": "Voiture", "attend": [{"geste": "revenir"}]}
+    ]
+  }
+]

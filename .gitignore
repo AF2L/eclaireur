@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+/donnees/
+/demo/Essai/
+.fait-par-preparer
+node_modules/
+# Le travail des essais et du tournage : jamais publié.
+ecl-*
+/video/prises/

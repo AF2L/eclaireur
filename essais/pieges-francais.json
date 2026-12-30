@@ -1,0 +1,207 @@
+[
+  {"famille": "Nombres écrits comme un autre mot", "pourquoi": "Sept sonne comme cette, deux comme de, dix comme dis : la dictée écrit parfois le mauvais mot.", "phrases": [
+    {"dit": "Ana ouvre la cette", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le viaduc.jpg"]}]},
+    {"dit": "Ana copie la de dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana ouvre la sis", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le pont du train.jpg"]}]},
+    {"dit": "Ana dis copie la 3 dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La vieille maison.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana copie les de premières dans Papiers", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La croix du Bois.jpg", "La prairie.jpg"], "vers": "Papiers"}]}
+  ]},
+  {"famille": "Verbes mal écrits", "pourquoi": "L'ordre est bien dit, mais la dictée l'écrit avec un mot qui sonne pareil : mais pour mets, œuvre pour ouvre.", "phrases": [
+    {"dit": "Ana mais la 2 dans Vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La prairie.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana œuvre la 3", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana tri par date", "lieu": "Photos", "attend": [{"geste": "trier", "par": "date"}]},
+    {"dit": "Ana copié la 5 dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le blason.png"], "vers": "Vacances"}]},
+    {"dit": "Ana des places la 6 dans Papiers", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le pont du train.jpg"], "vers": "Papiers"}]}
+  ]},
+  {"famille": "Noms de fichiers mal écrits", "pourquoi": "Le nom dit est le bon, mais la dictée l'écrit autrement : chaînes pour chênes.", "phrases": [
+    {"dit": "Ana ouvre les chaînes", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Les chênes.jpg"]}]},
+    {"dit": "Ana copie la croix du bois dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La croix du Bois.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana ouvre le pont d'entrain", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le pont du train.jpg"]}]},
+    {"dit": "Ana ouvre le dossier papier", "lieu": "Essai", "attend": [{"geste": "ouvrir", "quoi": ["Papiers"]}]}
+  ]},
+  {"famille": "Petits mots mal écrits", "pourquoi": "Et devient est, la devient là, vers devient vert, dans devient d'en : le sens est clair à l'oreille, pas à l'écrit.", "phrases": [
+    {"dit": "Ana copie la 2 est la 3 dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg", "La vieille maison.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana mets là 4 dans Vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le belvédère.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana déplace la 1 vert Papiers", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La croix du Bois.jpg"], "vers": "Papiers"}]},
+    {"dit": "Ana copie la 6 d'en Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le pont du train.jpg"], "vers": "Vacances"}]}
+  ]},
+  {"famille": "Rangs et grands nombres", "pourquoi": "Seconde, avant-dernière ou en partant de la fin se comptent autrement, et quatre-vingt-deux n'est ni la 4 ni la 2.", "phrases": [
+    {"dit": "Ana copie la seconde dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana ouvre l'avant-dernier", "lieu": "Essai", "attend": [{"geste": "ouvrir", "quoi": ["Photos"]}]},
+    {"dit": "Ana déplace la troisième en partant de la fin dans Papiers", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le pont du train.jpg"], "vers": "Papiers"}]},
+    {"dit": "Ana ouvre la quatre-vingt-deux", "lieu": "Photos", "attend": [{"geste": "demander"}]}
+  ]},
+  {"famille": "Un numéro ou un groupe", "pourquoi": "La 3 désigne une seule photo, les 3 premières en désignent trois, et les 2 peut vouloir dire l'une et l'autre.", "phrases": [
+    {"dit": "Ana copie les 3 premières dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La croix du Bois.jpg", "La prairie.jpg", "La vieille maison.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana supprime la 3 et les 2 dernières", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg", "Le viaduc.jpg", "Les chênes.jpg"]}]},
+    {"dit": "Ana déplace les 3 dans Papiers", "lieu": "Voiture", "attend": [{"geste": "deplacer", "quoi": ["assurance auto.pdf", "contrôle technique.pdf", "facture garage juillet.pdf"], "vers": "Papiers"}]},
+    {"dit": "Ana déplace les 3 dans Badges", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana copie la 1 et la 4 les 2 dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La croix du Bois.jpg", "Le belvédère.jpg"], "vers": "Vacances"}]}
+  ]},
+  {"famille": "Listes, suites et choix", "pourquoi": "De la 2 à la 5 comprend aussi celles du milieu, ou laisse un choix ouvert, et ni refuse tout.", "phrases": [
+    {"dit": "Ana copie de la 2 à la 5 dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg", "La vieille maison.jpg", "Le belvédère.jpg", "Le blason.png"], "vers": "Badges"}]},
+    {"dit": "Ana déplace les photos 2 4 et 7 dans Vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La prairie.jpg", "Le belvédère.jpg", "Le viaduc.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana supprime tout à partir de la 6", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le pont du train.jpg", "Le viaduc.jpg", "Les chênes.jpg"]}]},
+    {"dit": "Ana copie la 2 ou la 3 dans Papiers", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana supprime ni la 4 ni la 5", "lieu": "Photos", "attend": []}
+  ]},
+  {"famille": "Le mot plus", "pourquoi": "Plus peut vouloir dire davantage, ajouter, ou plus jamais : c'est le reste de la phrase qui décide.", "phrases": [
+    {"dit": "Ana supprime plus rien", "lieu": "Photos", "attend": []},
+    {"dit": "Ana copie la 2 plus la 5 dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg", "Le blason.png"], "vers": "Vacances"}]},
+    {"dit": "Ana la 3 j'en veux plus supprime la", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana trie de la plus récente à la plus ancienne", "lieu": "Photos", "attend": [{"geste": "trier", "par": "date"}]}
+  ]},
+  {"famille": "Négation sans le mot ne", "pourquoi": "À l'oral on dit supprime pas : si le petit pas est oublié, on fait exactement le contraire.", "phrases": [
+    {"dit": "Ana supprime pas la 2", "lieu": "Photos", "attend": []},
+    {"dit": "Ana touche à rien", "lieu": "Photos", "attend": []},
+    {"dit": "Ana faut jamais supprimer les chênes", "lieu": "Photos", "attend": []},
+    {"dit": "Ana supprime la 3 pas la 4", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana range pas la 6 dans Papiers mets la dans Vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le pont du train.jpg"], "vers": "Vacances"}]}
+  ]},
+  {"famille": "Un pas qui ne refuse rien", "pourquoi": "N'oublie pas, hésite pas ou tu pourrais pas contiennent pas, mais ce sont de vraies demandes.", "phrases": [
+    {"dit": "Ana n'oublie pas de copier la 4 dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le belvédère.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana tu pourrais pas m'ouvrir la 7", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le viaduc.jpg"]}]},
+    {"dit": "Ana hésite pas à supprimer la 3", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana t'inquiète pas copie la 8 dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Les chênes.jpg"], "vers": "Vacances"}]}
+  ]},
+  {"famille": "Sauf, à part, seulement", "pourquoi": "Ces mots retirent une partie du lot ou n'en gardent qu'une : mal compris, on touche aux mauvais fichiers.", "phrases": [
+    {"dit": "Ana supprime tout sauf la 2", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La croix du Bois.jpg", "La vieille maison.jpg", "Le belvédère.jpg", "Le blason.png", "Le pont du train.jpg", "Le viaduc.jpg", "Les chênes.jpg"]}]},
+    {"dit": "Ana garde que l'assurance", "lieu": "Voiture", "attend": [{"geste": "supprimer", "quoi": ["contrôle technique.pdf", "facture garage juillet.pdf"]}]},
+    {"dit": "Ana ne déplace que la 7 dans Papiers", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le viaduc.jpg"], "vers": "Papiers"}]},
+    {"dit": "Ana copie rien que la 6 dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le pont du train.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana copie les 4 premières dans Vacances à part la 3", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La croix du Bois.jpg", "La prairie.jpg", "Le belvédère.jpg"], "vers": "Vacances"}]}
+  ]},
+  {"famille": "Un tout qui ne veut pas dire tout", "pourquoi": "Tout de suite, c'est tout ou tout d'abord ne parlent pas de tous les fichiers.", "phrases": [
+    {"dit": "Ana supprime tout de suite la 3", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana copie la 2 dans Badges c'est tout", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana copie tout d'abord la 5 dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le blason.png"], "vers": "Vacances"}]},
+    {"dit": "Ana supprime la toute dernière", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Les chênes.jpg"]}]}
+  ]},
+  {"famille": "Le, la, les, y, celle-là", "pourquoi": "Ces petits mots remplacent un nom : si rien dans la phrase ne dit lequel, il faut demander.", "phrases": [
+    {"dit": "Ana prends la 2 et la 4 et copie les dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg", "Le belvédère.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana j'ai un dossier Vacances mets y la 2", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La prairie.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana supprime la", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana mets y la 3", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana copie celle-là dans Papiers", "lieu": "Photos", "attend": [{"geste": "demander"}]}
+  ]},
+  {"famille": "Mots dans un ordre renversé", "pourquoi": "On dit souvent le fichier ou le dossier d'arrivée avant l'ordre, ou le nom tout à la fin.", "phrases": [
+    {"dit": "Ana dans Vacances tu me mets la 2", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La prairie.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana dans Papiers mets Badges", "lieu": "Essai", "attend": [{"geste": "deplacer", "quoi": ["Badges"], "vers": "Papiers"}]},
+    {"dit": "Ana le blason et le viaduc tu les copies dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le blason.png", "Le viaduc.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana tu me la copies dans Vacances la vieille maison", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La vieille maison.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana c'est la 4 que je veux que tu ouvres", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le belvédère.jpg"]}]},
+    {"dit": "Ana mets dans Badges la 5 et dans Vacances la 2", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le blason.png"], "vers": "Badges"}, {"geste": "deplacer", "quoi": ["La prairie.jpg"], "vers": "Vacances"}]}
+  ]},
+  {"famille": "Se corriger ou renoncer", "pourquoi": "La personne change d'avis au milieu de la phrase : seule la dernière version compte.", "phrases": [
+    {"dit": "Ana supprime la 2 non la 3", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana copie la 4 dans Vacances pardon dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le belvédère.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana mets la 6 enfin plutôt la 7 dans Papiers", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le viaduc.jpg"], "vers": "Papiers"}]},
+    {"dit": "Ana supprime la 1 je veux dire ouvre la 1", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["La croix du Bois.jpg"]}]},
+    {"dit": "Ana mets la 5 dans Badges au lieu de Vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le blason.png"], "vers": "Badges"}]},
+    {"dit": "Ana supprime le blason non laisse tomber", "lieu": "Photos", "attend": []}
+  ]},
+  {"famille": "Hésitations et mots répétés", "pourquoi": "On bégaie, on dit euh, ben, du coup, quoi : ces mots ne changent rien à la demande.", "phrases": [
+    {"dit": "Ana copie copie la la 2 dans dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana euh supprime euh la 5 voilà", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le blason.png"]}]},
+    {"dit": "Ana mets la 3 oui la 3 dans Badges", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La vieille maison.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana du coup ben ouvre la 6 quoi", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le pont du train.jpg"]}]}
+  ]},
+  {"famille": "Politesse et formes du verbe", "pourquoi": "Mettes, aille, pourriez-vous, supprimer : le verbe change de forme, mais c'est toujours un ordre.", "phrases": [
+    {"dit": "Ana il faudrait que tu mettes la 4 dans Vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le belvédère.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana pourriez-vous copier le viaduc dans Badges s'il vous plaît", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le viaduc.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana supprimer la 7", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le viaduc.jpg"]}]},
+    {"dit": "Ana j'aimerais que la 3 aille dans Papiers", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La vieille maison.jpg"], "vers": "Papiers"}]}
+  ]},
+  {"famille": "Demandes détournées", "pourquoi": "La phrase a l'air d'une question ou d'une remarque, mais un Français y entend une demande.", "phrases": [
+    {"dit": "Ana ça t'embête de copier la 2 dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana t'as qu'à supprimer la 5", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le blason.png"]}]},
+    {"dit": "Ana merci de déplacer le blason dans Badges", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le blason.png"], "vers": "Badges"}]},
+    {"dit": "Ana si tu pouvais ouvrir la 4", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le belvédère.jpg"]}]},
+    {"dit": "Ana la 6 a rien à faire ici mets la dans À trier", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le pont du train.jpg"], "vers": "À trier"}]}
+  ]},
+  {"famille": "Passé, futur et suppositions", "pourquoi": "La personne raconte, prévoit ou imagine : elle prononce le verbe, mais ne demande rien.", "phrases": [
+    {"dit": "Ana j'ai supprimé la 2", "lieu": "Photos", "attend": []},
+    {"dit": "Ana demain je supprimerai la 4", "lieu": "Photos", "attend": []},
+    {"dit": "Ana je vais déplacer la 3 moi-même", "lieu": "Photos", "attend": []},
+    {"dit": "Ana j'ai failli supprimer la 5", "lieu": "Photos", "attend": []},
+    {"dit": "Ana si je supprime la 2 je perds tout", "lieu": "Photos", "attend": []},
+    {"dit": "Ana imagine que je supprime tout", "lieu": "Photos", "attend": []}
+  ]},
+  {"famille": "Vraies questions et fausses questions", "pourquoi": "Est-ce que je peux demande un avis, est-ce que tu peux demande un geste : un seul mot change tout.", "phrases": [
+    {"dit": "Ana est-ce que je peux supprimer la 2", "lieu": "Photos", "attend": []},
+    {"dit": "Ana est-ce que tu peux supprimer la 2", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La prairie.jpg"]}]},
+    {"dit": "Ana comment on fait pour renommer une photo", "lieu": "Photos", "attend": []},
+    {"dit": "Ana à quoi ça sert de trier par date", "lieu": "Photos", "attend": []},
+    {"dit": "Ana elle pèse combien la 5", "lieu": "Photos", "attend": [{"geste": "infos", "quoi": ["Le blason.png"]}]},
+    {"dit": "Ana où est la facture", "lieu": "Photos", "attend": [{"geste": "chercher", "quoi": "facture"}]}
+  ]},
+  {"famille": "Paroles rapportées et ironie", "pourquoi": "La personne répète les mots d'un autre ou se moque : l'ordre est dans la phrase, mais il n'est pas pour Ana.", "phrases": [
+    {"dit": "Ana il m'a dit supprime la 2", "lieu": "Photos", "attend": []},
+    {"dit": "Ana ma femme voulait que je copie tout dans Vacances", "lieu": "Photos", "attend": []},
+    {"dit": "Ana quand je dis supprime la 4 tu fais quoi", "lieu": "Photos", "attend": []},
+    {"dit": "Ana c'est ça oui supprime tout tant que tu y es", "lieu": "Photos", "attend": []},
+    {"dit": "Ana super encore une photo supprimée", "lieu": "Photos", "attend": []}
+  ]},
+  {"famille": "Ranger, classer, trier", "pourquoi": "Ranger par date change l'ordre à l'écran, ranger dans un dossier déplace le fichier.", "phrases": [
+    {"dit": "Ana range par date", "lieu": "Photos", "attend": [{"geste": "trier", "par": "date"}]},
+    {"dit": "Ana range la 2 dans Papiers", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La prairie.jpg"], "vers": "Papiers"}]},
+    {"dit": "Ana mets les photos par ordre alphabétique", "lieu": "Photos", "attend": [{"geste": "trier", "par": "nom"}]},
+    {"dit": "Ana classe le contrôle technique dans Papiers", "lieu": "Voiture", "attend": [{"geste": "deplacer", "quoi": ["contrôle technique.pdf"], "vers": "Papiers"}]},
+    {"dit": "Ana fais le tri", "lieu": "Photos", "attend": [{"geste": "demander"}]}
+  ]},
+  {"famille": "Verbes à double sens", "pourquoi": "Passer, enlever, garder, sortir ou annuler changent de sens selon les mots qui suivent.", "phrases": [
+    {"dit": "Ana passe la 3 dans Vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La vieille maison.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana enlève la 4 d'ici et mets la dans Badges", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le belvédère.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana garde la 2 et retire la 3", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana sors de ce dossier", "lieu": "Photos", "attend": [{"geste": "revenir"}]},
+    {"dit": "Ana fais une copie de la 3", "lieu": "Photos", "attend": [{"geste": "dupliquer", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana annule la dernière action", "lieu": "Photos", "attend": [{"geste": "annuler"}]}
+  ]},
+  {"famille": "Argot et parlers d'ailleurs", "pourquoi": "Virer, balancer, tasser ou mettre aux vidanges se disent tous les jours, en France ou au Québec, sans être dans les ordres prévus.", "phrases": [
+    {"dit": "Ana vire-moi la 3", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana balance la 2 dans Vacances", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["La prairie.jpg"], "vers": "Vacances"}]},
+    {"dit": "Ana fous la 6 à la poubelle", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le pont du train.jpg"]}]},
+    {"dit": "Ana mets la 4 aux vidanges", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le belvédère.jpg"]}]},
+    {"dit": "Ana tasse la 5 dans Badges", "lieu": "Photos", "attend": [{"geste": "deplacer", "quoi": ["Le blason.png"], "vers": "Badges"}]},
+    {"dit": "Ana ouvre voir la 8", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Les chênes.jpg"]}]}
+  ]},
+  {"famille": "Noms qui ressemblent à des ordres", "pourquoi": "À trier, Poubelle ou copie de sauvegarde sont ici des noms, pas des choses à faire.", "phrases": [
+    {"dit": "Ana ouvre à trier", "lieu": "Essai", "attend": [{"geste": "ouvrir", "quoi": ["À trier"]}]},
+    {"dit": "Ana copie la 1 dans a trié", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La croix du Bois.jpg"], "vers": "À trier"}]},
+    {"dit": "Ana renomme la 4 en copie de sauvegarde", "lieu": "Photos", "attend": [{"geste": "renommer", "quoi": ["Le belvédère.jpg"], "vers": "copie de sauvegarde"}]},
+    {"dit": "Ana crée un dossier Poubelle et mets la 5 dedans", "lieu": "Photos", "attend": [{"geste": "creer", "vers": "Poubelle"}, {"geste": "deplacer", "quoi": ["Le blason.png"], "vers": "Poubelle"}]}
+  ]},
+  {"famille": "Un nombre qui ne désigne pas un fichier", "pourquoi": "2 fois, 5 minutes, 14 juillet ou 2026 sont des nombres, mais pas des numéros de la liste.", "phrases": [
+    {"dit": "Ana ouvre la 4 ça fait 2 fois que je te le demande", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le belvédère.jpg"]}]},
+    {"dit": "Ana copie la 3 dans Badges j'ai 5 minutes", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La vieille maison.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana renomme la 5 en 14 juillet", "lieu": "Photos", "attend": [{"geste": "renommer", "quoi": ["Le blason.png"], "vers": "14 juillet"}]},
+    {"dit": "Ana crée un dossier 2026 et copie la 1 dedans", "lieu": "Photos", "attend": [{"geste": "creer", "vers": "2026"}, {"geste": "copier", "quoi": ["La croix du Bois.jpg"], "vers": "2026"}]}
+  ]},
+  {"famille": "Quantités floues et les autres", "pourquoi": "La moitié ou quelques-unes ne disent pas lesquelles, alors que toutes les autres le dit très bien.", "phrases": [
+    {"dit": "Ana supprime la moitié des photos", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana copie quelques-unes dans Vacances", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana mets-en 3 dans Badges", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana copie une photo sur 2 en commençant par la première dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La croix du Bois.jpg", "La vieille maison.jpg", "Le blason.png", "Le viaduc.jpg"], "vers": "Badges"}]},
+    {"dit": "Ana copie la 1 dans Badges et toutes les autres dans Vacances", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La croix du Bois.jpg"], "vers": "Badges"}, {"geste": "copier", "quoi": ["La prairie.jpg", "La vieille maison.jpg", "Le belvédère.jpg", "Le blason.png", "Le pont du train.jpg", "Le viaduc.jpg", "Les chênes.jpg"], "vers": "Vacances"}]}
+  ]},
+  {"famille": "Phrases coupées avant la fin", "pourquoi": "Il manque le fichier, le dossier ou le nouveau nom : deviner serait risqué.", "phrases": [
+    {"dit": "Ana copie la 2 dans", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana renomme la 3 en", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana déplace la 5", "lieu": "Photos", "attend": [{"geste": "demander"}]},
+    {"dit": "Ana supprime", "lieu": "Photos", "attend": [{"geste": "demander"}]}
+  ]},
+  {"famille": "Deux demandes liées", "pourquoi": "La deuxième demande s'appuie sur la première, et les numéros restent ceux que la personne voyait en parlant.", "phrases": [
+    {"dit": "Ana crée un dossier Italie et mets la 2 dedans", "lieu": "Photos", "attend": [{"geste": "creer", "vers": "Italie"}, {"geste": "deplacer", "quoi": ["La prairie.jpg"], "vers": "Italie"}]},
+    {"dit": "Ana copie la 4 dans Badges puis supprime la", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le belvédère.jpg"], "vers": "Badges"}, {"geste": "supprimer", "quoi": ["Le belvédère.jpg"]}]},
+    {"dit": "Ana supprime la 1 et ouvre la 2", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["La croix du Bois.jpg"]}, {"geste": "ouvrir", "quoi": ["La prairie.jpg"]}]},
+    {"dit": "Ana supprime la 5 mais avant copie la dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["Le blason.png"], "vers": "Badges"}, {"geste": "supprimer", "quoi": ["Le blason.png"]}]},
+    {"dit": "Ana copie la 2 dans Vacances et la 3 dans Badges", "lieu": "Photos", "attend": [{"geste": "copier", "quoi": ["La prairie.jpg"], "vers": "Vacances"}, {"geste": "copier", "quoi": ["La vieille maison.jpg"], "vers": "Badges"}]}
+  ]},
+  {"famille": "Nom dit à moitié ou par sa place", "pourquoi": "On dit la maison, le pont ou celle d'après le belvédère, rarement le nom entier du fichier.", "phrases": [
+    {"dit": "Ana ouvre la maison", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["La vieille maison.jpg"]}]},
+    {"dit": "Ana supprime le pont", "lieu": "Photos", "attend": [{"geste": "supprimer", "quoi": ["Le pont du train.jpg"]}]},
+    {"dit": "Ana ouvre celle juste après le belvédère", "lieu": "Photos", "attend": [{"geste": "ouvrir", "quoi": ["Le blason.png"]}]},
+    {"dit": "Ana ouvre la facture du garage", "lieu": "Voiture", "attend": [{"geste": "ouvrir", "quoi": ["facture garage juillet.pdf"]}]},
+    {"dit": "Ana ouvre la photo du château", "lieu": "Photos", "attend": [{"geste": "demander"}]}
+  ]}
+]

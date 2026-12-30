@@ -1,0 +1,1 @@
+{ "mcpServers": { "eclaireur": { "command": "node", "args": ["moteur/mcp.mjs"] } } }

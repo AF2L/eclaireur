@@ -1,0 +1,684 @@
+[
+ {
+  "dit": "Ana dis-moi tu peux m'ouvrir la photo du viaduc s'il te plaît",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "Le viaduc.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "euh la quatrième là fais voir en grand Ana",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "Le belvédère.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "Ana vire-moi les chênes non je me trompe le blason",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "supprimer",
+    "quoi": [
+     "Le blason.png"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "Ana est-ce que vous auriez l'amabilité de recopier la prairie dans les vacances",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "copier",
+    "quoi": [
+     "La prairie.jpg"
+    ],
+    "vers": "Vacances"
+   }
+  ]
+ },
+ {
+  "dit": "les chênes et la vieille maison tu me les bascules dans à trier Ana",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "deplacer",
+    "quoi": [
+     "Les chênes.jpg",
+     "La vieille maison.jpg"
+    ],
+    "vers": "À trier"
+   }
+  ]
+ },
+ {
+  "dit": "Ana les trois premières tu les mets à la poubelle",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "supprimer",
+    "quoi": [
+     "La croix du Bois.jpg",
+     "La prairie.jpg",
+     "La vieille maison.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "alors la première Ana tu vas me l'appeler croix de chez mémé",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "renommer",
+    "quoi": [
+     "La croix du Bois.jpg"
+    ],
+    "vers": "croix de chez mémé"
+   }
+  ]
+ },
+ {
+  "dit": "fais-moi un double du pont du train et après tu retournes en arrière Ana",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "dupliquer",
+    "quoi": [
+     "Le pont du train.jpg"
+    ]
+   },
+   {
+    "geste": "revenir"
+   }
+  ]
+ },
+ {
+  "dit": "Ana il pèse combien le viaduc",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "infos",
+    "quoi": [
+     "Le viaduc.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "Ana crée un dossier qui s'appelle Randonnée et tu glisses dedans la croix du Bois et le belvédère",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "creer",
+    "vers": "Randonnée"
+   },
+   {
+    "geste": "deplacer",
+    "quoi": [
+     "La croix du Bois.jpg",
+     "Le belvédère.jpg"
+    ],
+    "vers": "Randonnée"
+   }
+  ]
+ },
+ {
+  "dit": "copie la dernière dans badges et après tu me supprimes le blason Ana",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "copier",
+    "quoi": [
+     "Les chênes.jpg"
+    ],
+    "vers": "Badges"
+   },
+   {
+    "geste": "supprimer",
+    "quoi": [
+     "Le blason.png"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "Ana supprime la prairie euh non pardon pas la prairie le pont du train",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "supprimer",
+    "quoi": [
+     "Le pont du train.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "mets le viaduc dans vacances Ana enfin non dans à trier plutôt",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "deplacer",
+    "quoi": [
+     "Le viaduc.jpg"
+    ],
+    "vers": "À trier"
+   }
+  ]
+ },
+ {
+  "dit": "Ana ouvrez-moi la 2 non la 3 voilà la 3",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "La vieille maison.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "oh qu'est-ce qu'elle est jolie cette vieille maison Ana",
+  "lieu": "Photos",
+  "attend": []
+ },
+ {
+  "dit": "Ana non non surtout n'efface rien hein",
+  "lieu": "Photos",
+  "attend": []
+ },
+ {
+  "dit": "faudra qu'un de ces jours je fasse le tri dans tout ça Ana mais pas ce soir",
+  "lieu": "Photos",
+  "attend": []
+ },
+ {
+  "dit": "Ana range-moi tout ça par date et puis ouvre-moi la prairie",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "trier",
+    "par": "date"
+   },
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "La prairie.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "les plus grosses en mémoire je voudrais les voir classées par taille Ana",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "trier",
+    "par": "taille"
+   }
+  ]
+ },
+ {
+  "dit": "bon ben retourne en arrière Ana",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "revenir"
+   }
+  ]
+ },
+ {
+  "dit": "Ana oups défais ce que tu viens de faire",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "annuler"
+   }
+  ]
+ },
+ {
+  "dit": "prends-moi de la numéro 5 à la numéro 7 et copie-les dans papiers Ana",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "copier",
+    "quoi": [
+     "Le blason.png",
+     "Le pont du train.jpg",
+     "Le viaduc.jpg"
+    ],
+    "vers": "Papiers"
+   }
+  ]
+ },
+ {
+  "dit": "copie juste les chênes je te dirai après où ça va",
+  "lieu": "Photos",
+  "attend": [
+   {
+    "geste": "copier",
+    "quoi": [
+     "Les chênes.jpg"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "le belvédère Ana j'y avais emmené ma petite-fille quel beau souvenir",
+  "lieu": "Photos",
+  "attend": []
+ },
+ {
+  "dit": "Ana montre-moi les photos",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "Photos"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "le quatrième non pardon le troisième dossier ouvre-le Ana",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "Papiers"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "Ana fabrique-moi un nouveau dossier chantier Dupuis et tu y déplaces le dossier papiers",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "creer",
+    "vers": "Chantier Dupuis"
+   },
+   {
+    "geste": "deplacer",
+    "quoi": [
+     "Papiers"
+    ],
+    "vers": "Chantier Dupuis"
+   }
+  ]
+ },
+ {
+  "dit": "je voudrais Ana que le dossier badges s'appelle désormais médailles",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "renommer",
+    "quoi": [
+     "Badges"
+    ],
+    "vers": "médailles"
+   }
+  ]
+ },
+ {
+  "dit": "le dossier vacances il sert à rien il est vide balance-le Ana et ensuite montre-moi les badges",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "supprimer",
+    "quoi": [
+     "Vacances"
+    ]
+   },
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "Badges"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "Ana trouve-moi la facture d'électricité",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "chercher",
+    "quoi": "facture électricité"
+   }
+  ]
+ },
+ {
+  "dit": "j'ai paumé mon attestation de la mutuelle là tu peux la chercher Ana",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "chercher",
+    "quoi": "attestation mutuelle"
+   }
+  ]
+ },
+ {
+  "dit": "Ana tu sais que mon petit-fils il fait de la photo lui aussi",
+  "lieu": "Essai",
+  "attend": []
+ },
+ {
+  "dit": "classe-moi les dossiers par nom enfin non par date Ana",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "trier",
+    "par": "date"
+   }
+  ]
+ },
+ {
+  "dit": "Ana tu peux créer un dossier Mariage et puis l'ouvrir",
+  "lieu": "Essai",
+  "attend": [
+   {
+    "geste": "creer",
+    "vers": "Mariage"
+   },
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "Mariage"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "allez Ana bonne journée je vais manger",
+  "lieu": "Essai",
+  "attend": []
+ },
+ {
+  "dit": "peuchère avec cette chaleur on a envie de rien faire",
+  "lieu": "Essai",
+  "attend": []
+ },
+ {
+  "dit": "Ana ouvre-moi le contrôle technique",
+  "lieu": "Voiture",
+  "attend": [
+   {
+    "geste": "ouvrir",
+    "quoi": [
+     "contrôle technique.pdf"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "la facture du garage Ana fais-m'en un double puis dis-moi ce que pèse l'assurance",
+  "lieu": "Voiture",
+  "attend": [
+   {
+    "geste": "dupliquer",
+    "quoi": [
+     "facture garage juillet.pdf"
+    ]
+   },
+   {
+    "geste": "infos",
+    "quoi": [
+     "assurance auto.pdf"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "Ana envoie l'assurance et le contrôle technique dans à trier",
+  "lieu": "Voiture",
+  "attend": [
+   {
+    "geste": "deplacer",
+    "quoi": [
+     "assurance auto.pdf",
+     "contrôle technique.pdf"
+    ],
+    "vers": "À trier"
+   }
+  ]
+ },
+ {
+  "dit": "euh comment dire le machin de l'assurance là rebaptise-le assurance 2027 Ana",
+  "lieu": "Voiture",
+  "attend": [
+   {
+    "geste": "renommer",
+    "quoi": [
+     "assurance auto.pdf"
+    ],
+    "vers": "assurance 2027"
+   }
+  ]
+ },
+ {
+  "dit": "Ana crée-moi un dossier Garage et tu y mets une copie de la facture",
+  "lieu": "Voiture",
+  "attend": [
+   {
+    "geste": "creer",
+    "vers": "Garage"
+   },
+   {
+    "geste": "copier",
+    "quoi": [
+     "facture garage juillet.pdf"
+    ],
+    "vers": "Garage"
+   }
+  ]
+ },
+ {
+  "dit": "jetez-moi le deuxième je vous prie Ana euh non le troisième excusez-moi",
+  "lieu": "Voiture",
+  "attend": [
+   {
+    "geste": "supprimer",
+    "quoi": [
+     "facture garage juillet.pdf"
+    ]
+   }
+  ]
+ },
+ {
+  "dit": "Ana le premier et le dernier tu me les copies dans papiers et après tu reviens en arrière",
+  "lieu": "Voiture",
+  "attend": [
+   {
+    "geste": "copier",
+    "quoi": [
+     "assurance auto.pdf",
+     "facture garage juillet.pdf"
+    ],
+    "vers": "Papiers"
+   },
+   {
+    "geste": "revenir"
+   }
+  ]
+ },
+ {
+  "dit": "le contrôle technique Ana ils m'ont encore pris une fortune ces voleurs",
+  "lieu": "Voiture",
+  "attend": []
+ },
+ {
+  "dit": "la voiture Ana elle me coûte un bras en ce moment je te jure",
+  "lieu": "Voiture",
+  "attend": []
+ },
+ {
+  "dit": "Ana j'allais te dire de supprimer l'assurance mais finalement non laisse",
+  "lieu": "Voiture",
+  "attend": []
+ },
+ {
+  "dit": "Ana zoome un coup et glisse un peu à droite",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "zoomer",
+    "fois": 1
+   },
+   {
+    "geste": "bouger",
+    "ou": "droite"
+   }
+  ]
+ },
+ {
+  "dit": "rapproche trois fois en haut à gauche Ana",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "zoomer",
+    "fois": 3,
+    "ou": "haut gauche"
+   }
+  ]
+ },
+ {
+  "dit": "Ana mets le zoom à fond",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "zoomer",
+    "fois": "max"
+   }
+  ]
+ },
+ {
+  "dit": "recule Ana je veux revoir la photo en entier",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "dezoomer",
+    "fois": "entier"
+   }
+  ]
+ },
+ {
+  "dit": "dézoome deux fois s'il vous plaît",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "dezoomer",
+    "fois": 2
+   }
+  ]
+ },
+ {
+  "dit": "Ana décale-toi un peu vers la droite",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "bouger",
+    "ou": "droite"
+   }
+  ]
+ },
+ {
+  "dit": "monte monte je vois pas le haut",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "bouger",
+    "ou": "haut"
+   }
+  ]
+ },
+ {
+  "dit": "Ana grossis-moi le bas euh non le côté droit deux fois",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "zoomer",
+    "fois": 2,
+    "ou": "droite"
+   }
+  ]
+ },
+ {
+  "dit": "zoome deux fois et après va sur la gauche Ana",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "zoomer",
+    "fois": 2
+   },
+   {
+    "geste": "bouger",
+    "ou": "gauche"
+   }
+  ]
+ },
+ {
+  "dit": "Ana va voir en bas et puis dézoome un petit coup",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "bouger",
+    "ou": "bas"
+   },
+   {
+    "geste": "dezoomer",
+    "fois": 1
+   }
+  ]
+ },
+ {
+  "dit": "passe à la suivante Ana",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "suivant"
+   }
+  ]
+ },
+ {
+  "dit": "attends Ana je retrouve pas mes lunettes",
+  "lieu": "fichier",
+  "attend": []
+ },
+ {
+  "dit": "Ana copie celle-là dans vacances et ferme",
+  "lieu": "fichier",
+  "attend": [
+   {
+    "geste": "copier",
+    "quoi": [
+     "Le viaduc.jpg"
+    ],
+    "vers": "Vacances"
+   },
+   {
+    "geste": "revenir"
+   }
+  ]
+ },
+ {
+  "dit": "ah ouais il est haut quand même ce viaduc",
+  "lieu": "fichier",
+  "attend": []
+ }
+]

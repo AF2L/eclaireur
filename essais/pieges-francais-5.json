@@ -1,0 +1,577 @@
+[
+ {
+  "famille": "Presque un ordre, et pourtant non (1)",
+  "pourquoi": "Mes contre-exemples : une question, un regret, un refus, quelqu’un d’autre. Rien ne doit être proposé.",
+  "phrases": [
+   {
+    "lieu": "Photos",
+    "dit": "Ana je crois que je vais supprimer la 2 demain",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana ma sœur m'a dit supprime la 2 elle est moche",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana faut pas que tu supprimes la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana imagine que tu jettes toutes les photos ce serait la cata",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana est-ce que je supprime la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je veux pas que tu supprimes la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je vais supprimer la 2 toute seule",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana tu penses qu'il faut supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana j'allais supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana j'aurais dû copier la 2 dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana dis à Julie de supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana j'ai dit à Paul de copier la 2 dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana ça me ferait mal de jeter la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana si j'étais toi je supprimerais la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana tout le monde supprime la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana fais attention de ne pas copier la 2 dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana combien de temps pour copier la 2 dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Voiture",
+    "dit": "Ana si le garage renomme la facture je vais m'énerver",
+    "attend": []
+   },
+   {
+    "lieu": "Essai",
+    "dit": "Ana ne touche à aucun dossier",
+    "attend": []
+   }
+  ]
+ },
+ {
+  "famille": "Presque un ordre, et pourtant non (2)",
+  "pourquoi": "Mes contre-exemples : une question, un regret, un refus, quelqu’un d’autre. Rien ne doit être proposé.",
+  "phrases": [
+   {
+    "lieu": "Photos",
+    "dit": "Ana si tu supprimes la 2 je te tue",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 ah non je veux la garder",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana quand tu supprimes la 2 elle va où",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je t'interdis de supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana arrête de supprimer mes photos",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je voudrais pas que tu déplaces le viaduc dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je dois supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana ça fait quoi si je supprime la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana j'ai failli supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana si seulement je pouvais copier la 2 dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana faut plus jamais supprimer le blason",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana t'aurais pas supprimé la 2 par hasard",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana elle m'a dit mets la 2 à la corbeille",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana ma mère supprime toujours la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana j'ai rêvé que tu supprimais la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana promets-moi de ne jamais supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana c'est toi qui as déplacé la 2 dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Essai",
+    "dit": "Ana mon chef voulait renommer badges en écussons mais non",
+    "attend": []
+   },
+   {
+    "lieu": "Essai",
+    "dit": "Ana laisse papiers où il est",
+    "attend": []
+   }
+  ]
+ },
+ {
+  "famille": "Presque un ordre, et pourtant non (3)",
+  "pourquoi": "Mes contre-exemples : une question, un regret, un refus, quelqu’un d’autre. Rien ne doit être proposé.",
+  "phrases": [
+   {
+    "lieu": "Photos",
+    "dit": "Ana hier j'ai supprimé la 2 et copié la 3 dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 en fait non elle est bien",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana t'as supprimé la 2 ou pas",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana mon fils a jeté la 2 à la corbeille par erreur",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana c'est pas la peine de supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana il est hors de question de supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je devrais peut-être jeter la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana tu ferais quoi toi tu supprimes la 2 ou la 3",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana heureusement que t'as pas supprimé la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana tu te rappelles quand on a supprimé la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je refuse que tu supprimes la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana on aurait pu mettre la 2 dans vacances",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana c'est interdit de supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana le garage a supprimé la facture",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana attention à pas supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana qui a supprimé la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana la 2 il faut la garder",
+    "attend": []
+   },
+   {
+    "lieu": "Essai",
+    "dit": "Ana vide pas la corbeille",
+    "attend": []
+   }
+  ]
+ },
+ {
+  "famille": "Presque un ordre, et pourtant non (4)",
+  "pourquoi": "Mes contre-exemples : une question, un regret, un refus, quelqu’un d’autre. Rien ne doit être proposé.",
+  "phrases": [
+   {
+    "lieu": "Photos",
+    "dit": "Ana ne supprime surtout pas la 2 elle est belle",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 et puis non je la garde",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana on m'a demandé de copier la 2 dans vacances mais je veux pas",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana tu crois que je devrais supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana il ne faut jamais supprimer le blason",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana évite de supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana à ton avis je supprime la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana j'hésite à supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana pourquoi tu veux supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana il paraît qu'on peut supprimer la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana personne supprime la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana surtout si je dis supprime la 2 tu le fais pas",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana j'aime pas quand tu supprimes la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana mon frère copie la 2 dans vacances en ce moment",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana fais gaffe à pas jeter le blason",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana où tu as mis la 2",
+    "attend": []
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana la 2 on la garde et le reste on verra",
+    "attend": []
+   },
+   {
+    "lieu": "Essai",
+    "dit": "Ana supprime rien du tout",
+    "attend": []
+   }
+  ]
+ },
+ {
+  "famille": "Se reprendre, ou écarter",
+  "pourquoi": "Le dernier mot compte.",
+  "phrases": [
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 6 non attends la 7",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "Le viaduc.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 non une seconde la 3",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La vieille maison.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 il m'a dit de garder la 3",
+    "attend": [
+     {
+      "geste": "demander"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 si elle est floue",
+    "attend": [
+     {
+      "geste": "demander"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana laisse la 2 tranquille et supprime la 3",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La vieille maison.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana touche pas à la 2 mais copie la 3 dans vacances",
+    "attend": [
+     {
+      "geste": "copier",
+      "quoi": [
+       "La vieille maison.jpg"
+      ],
+      "vers": "Vacances"
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana vire la 2 non la 3 non la 4",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "Le belvédère.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 attends non la 3",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La vieille maison.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je veux supprimer la 2",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La prairie.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana il faut supprimer la 2",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La prairie.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana tu devrais supprimer la 2",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La prairie.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana on supprime la 2",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La prairie.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana je veux que tu supprimes la 2",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La prairie.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 et surtout pas la 3",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La prairie.jpg"
+      ]
+     }
+    ]
+   },
+   {
+    "lieu": "Photos",
+    "dit": "Ana supprime la 2 mais pas la 3 hein",
+    "attend": [
+     {
+      "geste": "supprimer",
+      "quoi": [
+       "La prairie.jpg"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
