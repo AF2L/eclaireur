@@ -4,11 +4,34 @@
 
 **A file explorer for Mac, made for AIs: they search, it shows. You watch and you talk.**
 
+**Local first: your personal documents stay on your Mac.**
+
 [![Watch the video](video/apercu.jpg)](video/eclaireur.mp4)
 
 *Under two minutes, in French, with sound. The documents, pictures and voices are all made up. Nothing is sped up, only empty waiting time was cut. The AI's answer was prepared in advance.*
 
 > **Éclaireur only speaks and understands French for now.** The screens and the guide are in French too.
+
+## Local first
+
+Taxes, health, banking, contracts: these are documents you would rather not send over the Internet. With Éclaireur, they don't have to leave.
+
+It runs on small AIs installed on the Mac. They write down what you say, read scanned documents, suggest a name and give Ana her voice. **As long as you do not connect an online AI, nothing goes out to the Internet**: not your files, not their names, not your voice.
+
+Measured on 27 and 28 December 2026, with the microphone and the voice on: no exchange with the Internet ([details and limits, in French](GUIDE.md#tes-fichiers--ce-qui-part-ce-qui-ne-part-pas)). Suggested names were added later and were not part of that measurement; they use the model Apple stores on the device.
+
+Three of these AIs come from Apple and are already part of macOS. Only one is installed on top, if you want it to talk.
+
+| AI | Made by | What it does | To install? |
+|---|---|---|---|
+| Dictation | Apple | writes down what you say | no, but French must be turned on in the Mac's dictation |
+| Vision | Apple | reads scanned documents, finds people in a photo | no |
+| Apple Intelligence | Apple | suggests a name, only when you ask for one | no, turn it on in the Mac's settings |
+| [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) | Kyutai | Ana's voice | yes, optional: without it, answers are written instead of spoken |
+
+**And if you want to go further, you connect your own AI**: Claude, or any AI that speaks MCP. It answers real questions, such as "does the insurance cover the leak?". You decide, and it is the only one that can send anything off the Mac: see [what leaves](#what-leaves-your-mac-and-what-does-not).
+
+Search uses Apple's Spotlight. Tidying up follows written rules, with no AI.
 
 ## The idea
 
@@ -16,7 +39,7 @@ An AI can read your files, but it is bad at showing them to you: you get a summa
 
 Éclaireur ("the scout") is the missing screen. The AI says what to show. Éclaireur opens the real document, scrolls to the right passage by itself, highlights it, and puts the answer next to its proof. If the highlighted words are not in the document, it refuses to show them.
 
-It also works with no AI connected: you talk, it opens, searches and tidies up.
+It also works with no online AI: you talk, it opens, searches and tidies up.
 
 - **Look**: photos, PDF, Word, Excel, videos, sounds, ZIP. "Ana, open the statues", then "zoom in on the person in the middle".
 - **Search**: in file names and in the text of your documents, even scanned ones.
@@ -59,7 +82,7 @@ It speaks MCP, the common language of AIs. It is designed to complement these to
 
 ## Try it
 
-You need a Mac with an Apple chip, macOS 26 or later, Xcode, and [Node](https://nodejs.org) 22 or later.
+You need a Mac with an Apple chip, macOS 26 or later, Xcode, and [Node](https://nodejs.org) 22 or later. In System Settings, Keyboard, Dictation: add French.
 
 ```bash
 git clone https://github.com/AF2L/eclaireur.git && cd eclaireur

@@ -4,9 +4,32 @@
 
 **Un explorateur de fichiers pour Mac, fait pour les IA : elles cherchent, il montre. Tu regardes et tu parles.**
 
+**Il marche d'abord en local : tes papiers personnels restent sur ton Mac.**
+
 [![Voir la vidéo](video/apercu.jpg)](video/eclaireur.mp4)
 
 *Moins de deux minutes, avec le son. Les papiers, les images et les voix sont fabriqués. Rien n'est accéléré, seules les attentes vides sont coupées. La réponse de l'IA était préparée d'avance.*
+
+## D'abord sur ton Mac
+
+Impôts, santé, banque, contrats : ce sont des papiers qu'on n'a pas envie d'envoyer sur Internet. Avec Éclaireur, ils n'ont pas à partir.
+
+Il fonctionne avec de petites IA installées sur le Mac. Elles écrivent ce que tu dis, lisent les papiers scannés, proposent un nom et donnent sa voix à Ana. **Tant que tu ne branches pas d'IA en ligne, rien ne part sur Internet** : ni tes fichiers, ni leurs noms, ni ta voix.
+
+Mesuré les 27 et 28 décembre 2026, micro et voix allumés : aucun échange avec Internet ([détail et limite de la mesure](GUIDE.md#tes-fichiers--ce-qui-part-ce-qui-ne-part-pas)). Les noms proposés ont été ajoutés après et n'étaient pas dans cette mesure ; ils utilisent le modèle qu'Apple range sur l'appareil.
+
+Trois de ces IA viennent d'Apple et sont déjà dans macOS. Une seule s'installe en plus, si tu veux qu'il parle.
+
+| IA | Faite par | Elle sert à | À installer ? |
+|---|---|---|---|
+| Dictée | Apple | écrire ce que tu dis | non, mais le français doit être activé dans la dictée du Mac |
+| Vision | Apple | lire les papiers scannés, repérer les personnes sur une photo | non |
+| Apple Intelligence | Apple | proposer un nom, seulement quand tu dis « cherche un nom » | non, à activer dans les réglages du Mac |
+| [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) | Kyutai | la voix d'Ana | oui, facultatif : sans elle, il écrit au lieu de parler |
+
+**Et si tu veux aller plus loin, tu branches ton IA** : Claude, ou toute IA qui parle MCP. Elle répond aux vraies questions, comme « est-ce que l'assurance rembourse la fuite ? ». C'est toi qui décides, et c'est la seule qui peut envoyer quelque chose hors du Mac : voir [ce qui part](#ce-qui-part-ce-qui-ne-part-pas).
+
+La recherche passe par Spotlight, d'Apple. Le rangement suit des règles écrites, sans IA.
 
 ## L'idée
 
@@ -14,7 +37,7 @@ Une IA sait lire tes fichiers, mais elle te les montre mal : un résumé dans un
 
 Éclaireur est l'écran qui manque. L'IA dit quoi montrer. Lui ouvre le vrai papier, descend tout seul jusqu'au bon passage, le surligne, et pose la réponse à côté de sa preuve. Si les mots surlignés ne sont pas dans le papier, il refuse de les montrer.
 
-Il marche aussi sans aucune IA branchée : tu parles, il ouvre, il cherche, il range.
+Il marche aussi sans aucune IA en ligne : tu parles, il ouvre, il cherche, il range.
 
 - **Voir** : photos, PDF, Word, Excel, vidéos, sons, ZIP. « Ana, ouvre les statues », puis « zoome sur la personne du milieu ».
 - **Chercher** : dans les noms et dans le texte des papiers, même scannés.
@@ -40,7 +63,7 @@ Le détail, ligne par ligne : [GUIDE.md](GUIDE.md#tes-fichiers--ce-qui-part-ce-q
 
 ## L'essayer
 
-Il faut un Mac avec une puce Apple, macOS 26 ou plus, Xcode et [Node](https://nodejs.org) 22 ou plus.
+Il faut un Mac avec une puce Apple, macOS 26 ou plus, Xcode et [Node](https://nodejs.org) 22 ou plus. Dans Réglages Système, Clavier, Dictée : ajoute le français.
 
 ```bash
 git clone https://github.com/AF2L/eclaireur.git && cd eclaireur
